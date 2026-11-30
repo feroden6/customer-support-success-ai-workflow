@@ -1,0 +1,10 @@
+report_id,test_date,sample,thickness_note,mean_temperature_C,test_method,k_W_mK,R_m2K_W
+17983,2026-11-18,Rubberish Coir - Untreated,As reported,25,ASTM C518-21,0.059705,0.873955
+17983,2026-11-18,Rubberish Coir - Boric Acid + Borax,As reported,25,ASTM C518-21,0.063374,0.847549
+17983,2026-11-18,Rubberish Coir - APP + Boric Acid,As reported,25,ASTM C518-21,0.060139,0.915769
+17983,2026-11-18,Loose Cotton - Untreated,As reported,25,ASTM C518-21,0.043533,1.922863
+17983,2026-11-18,Loose Cotton - Chitosan,As reported,25,ASTM C518-21,0.042713,1.818908
+17983,2026-11-18,Loose Cotton - Chitosan + APP,As reported,25,ASTM C518-21,0.042731,1.857596
+17983,2026-11-18,Loose Cotton - Boric Acid + Borax,As reported,25,ASTM C518-21,0.043751,1.942882
+18052,2026-11-24,Loose Cotton Untreated - 75mm,75 mm,25,ASTM C518-21,0.042690,1.862899
+18052,2026-11-24,Loose Coir - 12mm,12 mm,25,ASTM C518-21,0.049084,0.354321
